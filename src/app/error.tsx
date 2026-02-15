@@ -1,11 +1,11 @@
-'use client'
-import React from 'react'
+ 'use client'
 
-export default function Error({error}) {
-    console.log(error)
-  return (
-    <div>
-        {error.message}
-    </div>
-  )
+interface ErrorProps {
+  error?: Error
 }
+
+export default function Error({ error }: ErrorProps) {
+  console.log(error)
+  return <div>{error?.message || "Something went wrong"}</div>
+}
+
