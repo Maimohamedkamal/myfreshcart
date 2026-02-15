@@ -18,7 +18,7 @@ export default function Wishlist() {
 
   
 const [disable,setdisable]=useState(false)
-  const  [productinwish,setproductinwish]=useState([])
+  const  [productinwish,setproductinwish]=useState<WishlistItem>([])
 const [loading,setloading]=useState(true)
 
 
